@@ -1,0 +1,178 @@
+:root {
+  --bg-start: #eef7f1;
+  --bg-end: #f9efe1;
+  --card-bg: #ffffff;
+  --text-main: #142018;
+  --text-soft: #4e5a51;
+  --accent: #0d7a53;
+  --accent-hover: #0a6544;
+  --border: #d9e3dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--text-main);
+  background: linear-gradient(150deg, var(--bg-start), var(--bg-end));
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(20, 32, 24, 0.08);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+}
+
+.result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.result-head h2 {
+  margin: 0;
+}
+
+p {
+  margin: 0 0 14px;
+  color: var(--text-soft);
+}
+
+#resize-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.file-label {
+  background: #ebf5f1;
+  border: 1px dashed #8eb7a4;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: #1b5f46;
+  cursor: pointer;
+}
+
+input[type="file"] {
+  flex: 1;
+  min-width: 220px;
+}
+
+#name-prefix {
+  flex: 1;
+  min-width: 220px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--text-main);
+  background: #fff;
+}
+
+#name-prefix::placeholder {
+  color: #7d8b82;
+}
+
+button {
+  border: 0;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+button:disabled {
+  background: #93b4a5;
+  cursor: not-allowed;
+}
+
+#status {
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+.hint {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.result-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: #fbfdfb;
+}
+
+.result-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.result-card p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.result-card a {
+  display: inline-block;
+  text-decoration: none;
+  background: #ebf5f1;
+  color: #0d7a53;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.error {
+  color: #a71d2a;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: 14px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}

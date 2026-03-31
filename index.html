@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resize Foto Otomatis - NgantenStory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <h1>Resize Foto Otomatis - NgantenStory</h1>
+      <p>
+        Aturan:
+        portrait -> height <strong>1200px</strong>,
+        landscape/square -> width <strong>1200px</strong>.
+        Aspect ratio tetap terjaga.
+      </p>
+
+      <form id="resize-form">
+        <label for="photo-input" class="file-label">Pilih Foto</label>
+        <input id="photo-input" type="file" accept="image/*" multiple>
+        <input id="name-prefix" type="text" placeholder="Nama file (contoh: mongkagega)" autocomplete="off">
+        <button type="submit">Proses Foto</button>
+      </form>
+      <p class="hint">Jangan lupa isi nama file</p>
+
+      <p id="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <div class="result-head">
+        <h2>Hasil</h2>
+        <button id="download-zip" type="button" disabled>Download Semua (ZIP)</button>
+      </div>
+      <div id="results" class="results"></div>
+    </section>
+     
+
+  </main>
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
